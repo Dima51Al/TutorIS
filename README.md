@@ -22,3 +22,4 @@
 - [BPMN: обращение и пробное занятие](lab2/diagrams/01-intake.svg)
 - [BPMN: занятие, прогресс и расчёты](lab2/diagrams/02-lesson.svg)
 - [ЛР3: модели бизнес-процессов IDEF0, AS-IS и TO-BE](lab3/TutorIS-LR3.pdf)
+- [ЛР4: UML, ERD, C4 и уточнённые BPMN](lab4/TutorIS-LR4.pdf)
